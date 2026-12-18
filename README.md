@@ -1,5 +1,7 @@
 # Gaia DR3 × AllWISE | 318,425 W3 non-selections
 
+[Version 2 supplement](v2/README.md) · [Download v2.0.0](https://github.com/SputnikKaputtnik/gaia-allwise-w3-screen/releases/tag/v2.0.0) · Follow-up of 558 separate stars, independent W4 image tests and 18 NEOWISE light curves. The original ledger below is unchanged.
+
 **17 December 2026 · v1 · SputnikKaputtnik · exploratory, AI-assisted archival analysis**
 
 This ledger answers a limited question. Did a particular Gaia DR3 and AllWISE match fall below the joint selection criteria in two related 12 μm colour screens? For every listed pair, yes. It records work already done so that other observers can identify exact repeats and decide which objects merit a different test.
