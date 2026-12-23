@@ -1,5 +1,7 @@
 # Gaia DR3 × AllWISE | 318,425 W3 non-selections
 
+[Version 3 supplement](v3/README.md) · Gaia motion and SPHEREx check of two infrared-excess stars, 23 December 2026.
+
 [Zenodo DOI 10.5281/zenodo.25377662](https://doi.org/10.5281/zenodo.25377662) · [Version 2 supplement](v2/README.md) · [Download v2.0.0](https://github.com/SputnikKaputtnik/gaia-allwise-w3-screen/releases/tag/v2.0.0) · Follow-up of 558 separate stars, independent W4 image tests and 18 NEOWISE light curves. The original ledger below is unchanged.
 
 **17 December 2026 · v1 · SputnikKaputtnik · exploratory, AI-assisted archival analysis**
