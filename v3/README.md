@@ -60,7 +60,11 @@ Limits:
 
 ## Prior work check, 23 December 2026
 
-J032557 is listed in [Azimlu et al. 2015](https://doi.org/10.1088/0004-6256/150/3/95) (VizieR J/AJ/150/95, row 17). Neither star was found in Contardo & Hogg ([arXiv:2403.18941](https://arxiv.org/abs/2403.18941)), Moór et al. ([arXiv:2103.00568](https://arxiv.org/abs/2103.00568)), [arXiv:2602.23004](https://arxiv.org/abs/2602.23004), [arXiv:2505.07602](https://arxiv.org/abs/2505.07602) or [arXiv:2405.02927](https://arxiv.org/abs/2405.02927). J032557 was also absent from VizieR J/ApJS/225/15, J/ApJS/212/10, J/AJ/153/165, J/ApJ/868/43 and J/AJ/167/275. OpenAlex full-text and Zenodo searches gave no further match for either star. SIMBAD was unavailable and ADS was not searched, so other mentions may exist.
+J032557 is listed in [Azimlu et al. 2015](https://doi.org/10.1088/0004-6256/150/3/95) (VizieR J/AJ/150/95, row 17).
+
+**Correction, later on 23 December 2026:** J032557 is also a Class I/II young stellar object candidate in Marton et al. 2016 ([VizieR J/MNRAS/458/3479](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/458/3479)) and appears as AWI0005ykn in a [Disk Detective source list](https://github.com/nasa/PointCloudsVR/blob/master/data/particles/KnownGaiaStars/DR2/Disk_Detective.csv) in a NASA repository, public since 2019. How Disk Detective rated it is not known to us. Our first check had queried only the later Marton et al. 2019 catalogue and had not searched GitHub. The v3.0.0 archive predates this correction. Measurements and conclusions are unchanged.
+
+Neither star was found in Contardo & Hogg ([arXiv:2403.18941](https://arxiv.org/abs/2403.18941)), Moór et al. ([arXiv:2103.00568](https://arxiv.org/abs/2103.00568)), [arXiv:2602.23004](https://arxiv.org/abs/2602.23004), [arXiv:2505.07602](https://arxiv.org/abs/2505.07602) or [arXiv:2405.02927](https://arxiv.org/abs/2405.02927). J032557 was also absent from VizieR J/ApJS/225/15, J/ApJS/212/10, J/AJ/153/165, J/ApJ/868/43 and J/AJ/167/275. OpenAlex full-text and Zenodo searches gave no further match for either star. SIMBAD was unavailable and ADS was not searched, so other mentions may exist.
 
 ## Credits
 
