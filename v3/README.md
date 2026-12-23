@@ -8,6 +8,8 @@ Exploratory community data note, 23 December 2026. Prepared by SputnikKaputtnik 
 
 **J022422.24+163315.1** (Gaia DR3 79526061129736576) shows a 12 μm excess in AllWISE but none in SPHEREx up to 5 μm. Its origin stays open. Chance alignment with a background galaxy is a realistic explanation.
 
+**Update, later on 23 December 2026:** a background galaxy is now very likely for J022422. The LOFAR Two-metre Sky Survey DR3 (Shimwell et al. 2026, [VizieR J/A+A/707/A198](https://doi.org/10.26093/cds/vizier/bc-p3/lbji)) lists a 144 MHz source, ILTJ022422.21+163315.2, with 1.37 ± 0.24 mJy, 0.7″ from the star. The position error is about 0.6″. From the local source density, an unrelated match within 1″ has a probability of about 0.02 %. A quiet Sun-like star at 384 pc is not expected to be detectable at this level, and the flux is typical of galaxies with similar 22 μm brightness. No image resolves a galaxy directly, so this is strong evidence and not proof. We no longer treat J022422 as a dust candidate. The v3.0.0 archive predates this update, and the measurements are unchanged.
+
 | | J032557 | J022422 |
 |---|---|---|
 | Distance, G | 362 pc, 13.14 | 384 pc, 13.04 |
@@ -68,4 +70,4 @@ Neither star was found in Contardo & Hogg ([arXiv:2403.18941](https://arxiv.org/
 
 ## Credits
 
-Text and derived tables CC BY 4.0, code MIT, subject to upstream rights. Uses ESA Gaia (DPAC), WISE and NEOWISE (UCLA, JPL/Caltech, NASA), SPHEREx (NASA, Caltech/JPL) via NASA/IPAC IRSA, LAMOST, TESS, 2MASS and VizieR (CDS). Versions 1 and 2 are unchanged.
+Text and derived tables CC BY 4.0, code MIT, subject to upstream rights. Uses ESA Gaia (DPAC), WISE and NEOWISE (UCLA, JPL/Caltech, NASA), SPHEREx (NASA, Caltech/JPL) via NASA/IPAC IRSA, LAMOST, TESS, 2MASS, LOFAR (LoTSS DR3) and VizieR (CDS). Versions 1 and 2 are unchanged.
